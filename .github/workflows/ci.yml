@@ -6,6 +6,7 @@ on:
       - main
   schedule:
     - cron: "0 17 * * *"
+  workflow_dispatch:
 
 jobs:
   autogreen:
@@ -16,7 +17,7 @@ jobs:
   
     steps:
       - name: Clone repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: Auto green
         run: |
